@@ -1,0 +1,328 @@
+{
+ "stand": "2026-12-10",
+ "liste_stand": "2026-12-10",
+ "gesucht": [
+  "BF-111-018",
+  "BF-111-019",
+  "BF-111-020",
+  "BF-111-021",
+  "BF-111-022",
+  "BF-111-023",
+  "BF-111-024",
+  "BF-111-025",
+  "BF-112-020",
+  "BF-112-021",
+  "BF-112-022",
+  "BF-112-023",
+  "BF-112-024",
+  "BF-112-025",
+  "BF-112-026",
+  "BF-127-032",
+  "BF-127-033",
+  "BF-127-035",
+  "BF-127-034",
+  "BF-127-038",
+  "BF-127-041",
+  "BF-127-040",
+  "BF-127-036",
+  "BF-127-039",
+  "BF-127-037",
+  "BF-128-084",
+  "BF-128-083",
+  "BF-128-085",
+  "BF-128-086",
+  "BF-128-088",
+  "BF-128-095",
+  "BF-128-087",
+  "BF-128-089",
+  "BF-128-096",
+  "BF-128-093",
+  "BF-128-094",
+  "BF-128-092",
+  "BF-128-090",
+  "BF-128-091",
+  "BF-128-097",
+  "BF-128-106",
+  "BF-128-103",
+  "BF-128-105",
+  "BF-128-102",
+  "BF-128-101",
+  "BF-128-099",
+  "BF-128-100",
+  "BF-128-104",
+  "BF-128-098",
+  "BF-128-107",
+  "BF-128-113",
+  "BF-128-116",
+  "BF-128-115",
+  "BF-128-114",
+  "BF-128-109",
+  "BF-128-108",
+  "BF-130-143",
+  "BF-130-144",
+  "BF-130-145",
+  "BF-130-146",
+  "BF-130-148",
+  "BF-130-147",
+  "BF-132-078",
+  "BF-132-077",
+  "111-080",
+  "111-081",
+  "111-082",
+  "112-010"
+ ],
+ "vorschlaege": [
+  {
+   "ref": "BF-111-018",
+   "bild_url": "https://i.ebayimg.com/images/g/y9UAAOSwI7doSoin/s-l1600.jpg",
+   "seite_url": "https://www.ebay.de/itm/388569205754",
+   "quelle": "eBay",
+   "beschreibung": "GA PSo 1 10 Pf Bundestag, gebraucht, K2 Speyer"
+  },
+  {
+   "ref": "BF-111-018",
+   "bild_url": "https://philaseiten.wavecdn.net/up/1324259/3/6/a6a929aa_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?CP=0&F=1&ST=12871&full=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "PSo 1 (Inlandskarte 10 Pf) gebraucht, Schalksmühle 26.9.49 nach Dortmund (Beitrag #13)"
+  },
+  {
+   "ref": "BF-111-020",
+   "bild_url": "https://philaseiten.wavecdn.net/up/94111956/7/7/0297170a_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?ST=12789&CP=0&F=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "PSo 1 mit Bonner Sonderstempel vom Ersttag 7.9.49, zwei Tage später gelaufen (Beitrag #9, Bild 1) – Stempeltext Ⓢ1 bitte am Bild prüfen"
+  },
+  {
+   "ref": "BF-111-024",
+   "bild_url": "https://philaseiten.wavecdn.net/up/94111956/5/1/222abffd_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?ST=12789&CP=0&F=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "PSo 1 gebraucht in der frz. Zone, Metzingen 27.9.49, mit Steuermarke Wohnungsbauabgabe (Beitrag #9, Bild 2)"
+  },
+  {
+   "ref": "BF-112-020",
+   "bild_url": "https://philaseiten.wavecdn.net/up/13690045/6/1/a1655570_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?CP=0&F=1&ST=12871&full=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "PSo 2 gebraucht, Hemer 22.10.49 nach Winterthur (Beitrag #14, Bild 1)"
+  },
+  {
+   "ref": "BF-112-020",
+   "bild_url": "https://philaseiten.wavecdn.net/up/13690045/8/3/cb969cfa_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?CP=0&F=1&ST=12871&full=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "PSo 2 gebraucht, Hemer 22.10.49 nach Winterthur (Beitrag #14, Bild 2)"
+  },
+  {
+   "ref": "BF-112-020",
+   "bild_url": "https://philaseiten.wavecdn.net/up/34792419/3/4/4ccad9b5_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?ST=12789&CP=0&F=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "PSo 2 'Normalversion' ohne Zusatzfrankatur ins Ausland, Maschinenstempel Grenzlandring (Beitrag #24)"
+  },
+  {
+   "ref": "BF-112-021",
+   "bild_url": "https://philaseiten.wavecdn.net/up/66622641/3/2/56a17060_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?ST=12789&CP=0&F=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "PSo 2 mit 35 Pf Zusatzfrankatur, R-Luftpost nach Berlin 14.9.49 (Beitrag #6)"
+  },
+  {
+   "ref": "BF-112-021",
+   "bild_url": "https://philaseiten.wavecdn.net/up/94111956/0/4/5739846c_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?ST=12789&CP=0&F=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "PSo 2 mit 30 Pf Zusatzfrankatur (Luftpost Ausland) (Beitrag #9, Bild 3)"
+  },
+  {
+   "ref": "BF-127-033",
+   "bild_url": "https://philaseiten.wavecdn.net/up/1545103/2/9/2f6061f1_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?CP=0&F=1&ST=12871&full=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "P 11 I gebraucht, Ortskarte München 12.8.52 (Beitrag #10, Bild 1)"
+  },
+  {
+   "ref": "BF-127-033",
+   "bild_url": "https://philaseiten.wavecdn.net/up/1545103/1/9/0bdc0088_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?CP=0&F=1&ST=12871&full=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "P 11 I gebraucht, Ortskarte München 12.8.52 (Beitrag #10, Bild 2)"
+  },
+  {
+   "ref": "BF-127-040",
+   "bild_url": "https://philaseiten.wavecdn.net/up/13690045/0/1/b28017fa_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?CP=0&F=1&ST=12871&full=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "P 11 II gebraucht, Hamburg 3.8.53, Masch.-Stempel Gartenbau-Ausstellung (Beitrag #12, Bild 1)"
+  },
+  {
+   "ref": "BF-127-040",
+   "bild_url": "https://philaseiten.wavecdn.net/up/13690045/2/9/e7bb25f8_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?CP=0&F=1&ST=12871&full=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "P 11 II gebraucht, Hamburg 3.8.53 (Beitrag #12, Bild 2)"
+  },
+  {
+   "ref": "BF-128-084",
+   "bild_url": "https://philaseiten.wavecdn.net/up/1545103/5/0/16bd76bc_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?CP=0&F=1&ST=12871&full=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "P 12 I A gebraucht, Eberbach 11.12.51 nach Grenzach (Beitrag #15)"
+  },
+  {
+   "ref": "BF-128-086",
+   "bild_url": "https://philaseiten.wavecdn.net/up/1545103/2/6/e28e00af_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?CP=0&F=1&ST=12871&full=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "P 12 I B gebraucht, Stelle 11.9.52 nach Hamburg (Beitrag #15)"
+  },
+  {
+   "ref": "BF-128-085",
+   "bild_url": "https://langbrief.de/artikel/ID_33402.jpg",
+   "seite_url": "https://langbrief.de/such_phil.php?grp=I&hgl=G&hgr=B",
+   "quelle": "langbrief.de",
+   "beschreibung": "GA P 12 I B ungebraucht, 10 Pf Posthorn, gleich hoher Druckvermerk (Art. 33402)"
+  },
+  {
+   "ref": "BF-128-090",
+   "bild_url": "https://philaseiten.wavecdn.net/up/13690045/2/1/86f50646_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?CP=0&F=1&ST=12871&full=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "P 12 II gebraucht, Giessen 23.12.52 nach Köln (Beitrag #19, Bild 1)"
+  },
+  {
+   "ref": "BF-128-090",
+   "bild_url": "https://philaseiten.wavecdn.net/up/13690045/9/9/acd1c564_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?CP=0&F=1&ST=12871&full=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "P 12 II gebraucht, Giessen 23.12.52 nach Köln (Beitrag #19, Bild 2)"
+  },
+  {
+   "ref": "BF-130-143",
+   "bild_url": "https://langbrief.de/artikel/ID_33403.jpg",
+   "seite_url": "https://langbrief.de/such_phil.php?grp=I&hgl=G&hgr=B",
+   "quelle": "langbrief.de",
+   "beschreibung": "GA P 13 ungebraucht, 20 Pf Posthorn Auslandskarte (Art. 33403)"
+  },
+  {
+   "ref": "BF-130-144",
+   "bild_url": "https://philaseiten.wavecdn.net/up/13690045/5/6/fb10ad30_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?CP=0&F=1&ST=12871&full=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "P 13 gebraucht, Rheinhausen-Hochemmerich 13.3.52 nach Linz (Beitrag #21, Bild 1)"
+  },
+  {
+   "ref": "BF-130-144",
+   "bild_url": "https://philaseiten.wavecdn.net/up/13690045/6/2/04d1cb79_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?CP=0&F=1&ST=12871&full=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "P 13 gebraucht, Rheinhausen-Hochemmerich 13.3.52 nach Linz (Beitrag #21, Bild 2)"
+  },
+  {
+   "ref": "BF-128-098",
+   "bild_url": "https://langbrief.de/artikel/ID_31714.jpg",
+   "seite_url": "https://langbrief.de/such_phil.php?grp=I&hgl=G&hgr=B",
+   "quelle": "langbrief.de",
+   "beschreibung": "GA P 14 I ungebraucht, Doppelkarte 10/10 Pf mit Druckvermerk (Art. 31714)"
+  },
+  {
+   "ref": "BF-128-098",
+   "bild_url": "https://langbrief.de/artikel/ID_33404.jpg",
+   "seite_url": "https://langbrief.de/such_phil.php?grp=I&hgl=G&hgr=B",
+   "quelle": "langbrief.de",
+   "beschreibung": "GA P 14 I ungebraucht, Doppelkarte 10/10 Pf mit Druckvermerk (Art. 33404)"
+  },
+  {
+   "ref": "BF-128-102",
+   "bild_url": "https://langbrief.de/artikel/ID_33405.jpg",
+   "seite_url": "https://langbrief.de/such_phil.php?grp=I&hgl=G&hgr=B",
+   "quelle": "langbrief.de",
+   "beschreibung": "GA P 14 II ungebraucht, Doppelkarte 10/10 Pf ohne Druckvermerk (Art. 33405)"
+  },
+  {
+   "ref": "BF-128-100",
+   "bild_url": "https://philaseiten.wavecdn.net/up/13690045/0/7/abe3667e_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?CP=0&F=1&ST=12871&full=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "P 14 I Frageteil gebraucht, Frankfurt 26.11.53 (Beitrag #23, Bild 1) – Zuordnung Frage/Antwort nach Bildreihenfolge im Beitrag, bitte prüfen"
+  },
+  {
+   "ref": "BF-128-100",
+   "bild_url": "https://philaseiten.wavecdn.net/up/13690045/3/4/1c2346d7_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?CP=0&F=1&ST=12871&full=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "P 14 I Frageteil gebraucht (Beitrag #23, Bild 2) – Zuordnung Frage/Antwort nach Bildreihenfolge im Beitrag, bitte prüfen"
+  },
+  {
+   "ref": "BF-128-101",
+   "bild_url": "https://philaseiten.wavecdn.net/up/13690045/9/3/282ebea6_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?CP=0&F=1&ST=12871&full=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "P 14 I Antwortteil gebraucht, Trier 18.2.54 nach Cochem (Beitrag #23, Bild 3) – Zuordnung Frage/Antwort nach Bildreihenfolge im Beitrag, bitte prüfen"
+  },
+  {
+   "ref": "BF-128-101",
+   "bild_url": "https://philaseiten.wavecdn.net/up/13690045/5/1/fba9c1e4_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?CP=0&F=1&ST=12871&full=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "P 14 I Antwortteil gebraucht (Beitrag #23, Bild 4) – Zuordnung Frage/Antwort nach Bildreihenfolge im Beitrag, bitte prüfen"
+  },
+  {
+   "ref": "BF-128-104",
+   "bild_url": "https://philaseiten.wavecdn.net/up/13690045/5/9/b32b9e01_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?CP=0&F=1&ST=12871&full=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "P 14 II Frageteil gebraucht, Hamburg 1 16.8.54 nach Bremen (Beitrag #28, Bild 1) – Zuordnung Frage/Antwort nach Bildreihenfolge im Beitrag, bitte prüfen"
+  },
+  {
+   "ref": "BF-128-104",
+   "bild_url": "https://philaseiten.wavecdn.net/up/13690045/1/3/cebf5e34_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?CP=0&F=1&ST=12871&full=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "P 14 II Frageteil gebraucht (Beitrag #28, Bild 2) – Zuordnung Frage/Antwort nach Bildreihenfolge im Beitrag, bitte prüfen"
+  },
+  {
+   "ref": "BF-128-105",
+   "bild_url": "https://philaseiten.wavecdn.net/up/13690045/6/9/0592fde7_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?CP=0&F=1&ST=12871&full=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "P 14 II Antwortteil gebraucht, Waldbröl 7.6.54 nach Solingen-Wald (Beitrag #28, Bild 3) – Zuordnung Frage/Antwort nach Bildreihenfolge im Beitrag, bitte prüfen"
+  },
+  {
+   "ref": "BF-128-105",
+   "bild_url": "https://philaseiten.wavecdn.net/up/13690045/7/7/239479f6_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?CP=0&F=1&ST=12871&full=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "P 14 II Antwortteil gebraucht (Beitrag #28, Bild 4) – Zuordnung Frage/Antwort nach Bildreihenfolge im Beitrag, bitte prüfen"
+  },
+  {
+   "ref": "BF-130-147",
+   "bild_url": "https://philaseiten.wavecdn.net/up/13690045/3/3/e768d764_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?CP=0&F=1&ST=12871&full=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "P 15 Frageteil gebraucht, Hersbruck 14.11.53 nach Mailand (Beitrag #29, Bild 1) – Zuordnung Frage/Antwort nach Bildreihenfolge im Beitrag, bitte prüfen"
+  },
+  {
+   "ref": "BF-130-147",
+   "bild_url": "https://philaseiten.wavecdn.net/up/13690045/7/7/d0f429a9_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?CP=0&F=1&ST=12871&full=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "P 15 Frageteil gebraucht (Beitrag #29, Bild 2) – Zuordnung Frage/Antwort nach Bildreihenfolge im Beitrag, bitte prüfen"
+  },
+  {
+   "ref": "BF-130-148",
+   "bild_url": "https://philaseiten.wavecdn.net/up/13690045/7/9/ba6bed3e_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?CP=0&F=1&ST=12871&full=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "P 15 Antwortteil gebraucht, Fiesch (Wallis) 16.7.52 nach Stuttgart (Beitrag #29, Bild 3) – Zuordnung Frage/Antwort nach Bildreihenfolge im Beitrag, bitte prüfen"
+  },
+  {
+   "ref": "BF-130-148",
+   "bild_url": "https://philaseiten.wavecdn.net/up/13690045/2/9/0a91a35f_l.png",
+   "seite_url": "https://www.philaseiten.de/cgi-bin/index.pl?CP=0&F=1&ST=12871&full=1",
+   "quelle": "philaseiten.de (Forum)",
+   "beschreibung": "P 15 Antwortteil gebraucht (Beitrag #29, Bild 4) – Zuordnung Frage/Antwort nach Bildreihenfolge im Beitrag, bitte prüfen"
+  }
+ ]
+}
