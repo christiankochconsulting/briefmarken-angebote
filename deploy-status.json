@@ -1,19 +1,9 @@
 {
- "stand": "2026-12-14T08:07:30+01:00",
- "ergebnis": "ok",
- "commit": "ca16c6fe626ba919ea4c8cb47bae92e62a3cf4a1",
- "meldung": "App läuft mit ca16c6f 088 Diagnose Teil 2 (Angebote, Suche, UI-Views); Deploy-Diagnose misst auch Detailseiten [deploy]",
+ "stand": "2026-12-14T08:15:37+01:00",
+ "ergebnis": "fehler",
+ "commit": "f08a69abbdc3d84649d5bf1d7f73d6810f142670",
+ "meldung": "Migration 089_suche_status_schnell.sql in briefmarken_test fehlgeschlagen",
  "log": [
-  "2026-12-14 07:55:02 === Deployment startet (664ea9b 087 Diagnose: Laufzeiten der Abfragen von Marken-Detail und Ausgabe-Übersicht (MV 8, Bund 111) [deploy])",
-  "2026-12-14 07:55:04 Sicherung angelegt",
-  "2026-12-14 07:55:35 [briefmarken_test] spiele 087_diagnose_detailseiten.sql ein",
-  "NOTICE:  087 briefmarken_test MV8x=SBZ-8-002: m_kopf=125 a_zeilen=109",
-  "NOTICE:  087 briefmarken_test MV8=SBZ-8-001: m_kopf=139 a_zeilen=138",
-  "NOTICE:  087 briefmarken_test BRD111=111-001: m_kopf=138 a_zeilen=123",
-  "NOTICE:  087 briefmarken_test BRD111u=111-080: m_kopf=136 a_zeilen=121",
-  "2026-12-14 07:55:38 [briefmarken_test] 1 neue Migration(en)",
-  "2026-12-14 07:56:06 [briefmarken] spiele 087_diagnose_detailseiten.sql ein",
-  "NOTICE:  087 briefmarken MV8x=SBZ-8-002: m_kopf=169 a_zeilen=120",
   "NOTICE:  087 briefmarken MV8=SBZ-8-001: m_kopf=127 a_zeilen=124",
   "NOTICE:  087 briefmarken BRD111=111-001: m_kopf=121 a_zeilen=126",
   "NOTICE:  087 briefmarken BRD111u=111-080: m_kopf=131 a_zeilen=109",
@@ -63,6 +53,16 @@
   "2026-12-14 08:07:24 Seite /fehlliste: HTTP 200 in 0.210437s",
   "2026-12-14 08:07:24 Seite /suche?q=Kleinbogen: HTTP 200 in 0.367667s",
   "2026-12-14 08:07:25 Seite /durchgang: HTTP 200 in 0.142678s",
-  "2026-12-14 08:07:29 Status-Cache komplett: 4156 ms"
+  "2026-12-14 08:07:29 Status-Cache komplett: 4156 ms",
+  "2026-12-14 08:15:03 === Deployment startet (f08a69a 089 Detailseite schneller: v_suche_status rechnet nur noch die angefragte Marke (CTE nicht materialisiert) [deploy])",
+  "2026-12-14 08:15:05 Sicherung angelegt",
+  "2026-12-14 08:15:36 [briefmarken_test] spiele 089_suche_status_schnell.sql ein",
+  "ERROR:  column reference \"id\" is ambiguous",
+  "LINE 1: ...n v_suche_status s on s.marke_id = t.id where t.fach_id = id",
+  "                                                                     ^",
+  "DETAIL:  It could refer to either a PL/pgSQL variable or a table column.",
+  "QUERY:  select count(*)        from marke t join v_suche_status s on s.marke_id = t.id where t.fach_id = id",
+  "CONTEXT:  PL/pgSQL function inline_code_block line 8 at SQL statement",
+  "2026-12-14 08:15:36 FEHLER: Migration 089_suche_status_schnell.sql in briefmarken_test fehlgeschlagen"
  ]
 }
