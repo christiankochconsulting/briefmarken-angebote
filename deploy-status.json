@@ -1,14 +1,9 @@
 {
- "stand": "2026-12-14T08:32:07+01:00",
- "ergebnis": "ok",
- "commit": "be084d1a0751fe56975f935588c3f0a7860f3340",
- "meldung": "App läuft mit be084d1 Marken-Detail schneller: Sucheinstellung mit fester ID (v_suche_status nur für ein Objekt), Abfragen parallel [deploy]",
+ "stand": "2026-12-14T09:00:10+01:00",
+ "ergebnis": "fehler",
+ "commit": "a35352456172337c341746300d721ed2f89b985d",
+ "meldung": "Bildpaket infobox_ampost_bilder.tar konnte nicht geladen werden",
  "log": [
-  "DETAIL:  It could refer to either a PL/pgSQL variable or a table column.",
-  "QUERY:  select count(*)        from marke t join v_suche_status s on s.marke_id = t.id where t.fach_id = id",
-  "CONTEXT:  PL/pgSQL function inline_code_block line 8 at SQL statement",
-  "2026-12-14 08:15:36 FEHLER: Migration 089_suche_status_schnell.sql in briefmarken_test fehlgeschlagen",
-  "2026-12-14 08:20:02 === Deployment startet (b66e69a 089 korrigiert: Variablenname kollidierte mit Spalte id [deploy])",
   "2026-12-14 08:20:05 Sicherung angelegt",
   "2026-12-14 08:20:36 [briefmarken_test] spiele 089_suche_status_schnell.sql ein",
   "NOTICE:  089 briefmarken_test v_suche_status je Marke: vorher 1492 ms, nachher 1705 ms (Zeilen gesamt 57574)",
@@ -63,6 +58,11 @@
   "2026-12-14 08:32:00 Seite /ausgabe/111-001: HTTP 200 in 0.335375s",
   "2026-12-14 08:32:00 Seite /marke/SBZ-8-002/__data.json?x-sveltekit-invalidated=01: HTTP 200 in 0.293542s",
   "2026-12-14 08:32:00 Seite /ausgabe/SBZ-8-001/__data.json?x-sveltekit-invalidated=01: HTTP 200 in 0.254169s",
-  "2026-12-14 08:32:05 Status-Cache komplett: 4626 ms"
+  "2026-12-14 08:32:05 Status-Cache komplett: 4626 ms",
+  "2026-12-14 09:00:03 === Deployment startet (a353524 090 AM-Post: Katalogdaten je Druck (amerikanisch/englisch/deutsch), Papier- und Zähnungsmerkmale, Infobox mit Unterscheidungsbild [deploy])",
+  "2026-12-14 09:00:06 Sicherung angelegt",
+  "2026-12-14 09:00:07 lade infobox_ampost_bilder.tar",
+  "2026-12-14 09:00:09 infobox_ampost_bilder.tar: Prüfsumme passt nicht (789339618ef249266086e26d21d0c10277d164a654afac0284376dd23e4b63ce) – Freigabelink richtig?",
+  "2026-12-14 09:00:09 FEHLER: Bildpaket infobox_ampost_bilder.tar konnte nicht geladen werden"
  ]
 }
