@@ -1,14 +1,9 @@
 {
- "stand": "2026-12-16T14:03:35+01:00",
- "ergebnis": "ok",
- "commit": "4ee0b8f085ddd28fb300268dfdb568d4ed4a67e0",
- "meldung": "App läuft mit 4ee0b8f 165: Hauptnummer-Bilder 2022–23 aus Google-Bildersuche (Teil 2, 94 neu) [deploy]",
+ "stand": "2026-12-16T15:00:11+01:00",
+ "ergebnis": "fehler",
+ "commit": "c490b26e261f1fec3cd5f5cc1c92111daea7162b",
+ "meldung": "Bildpaket bund2020_google_bilder_3.tar konnte nicht geladen werden",
  "log": [
-  "2026-12-16 13:47:54 Seiten [BRD-1990]: /=0.13s/154kB /briefe=0.16s/200kB /fehlliste=0.19s/196kB /__data.json=0.15s/100kB",
-  "2026-12-16 13:47:55 Seiten [BRD-2000]: /=0.13s/158kB /briefe=0.15s/209kB /fehlliste=0.20s/208kB /__data.json=0.13s/107kB",
-  "2026-12-16 13:47:56 Seiten [BRD-2010]: /=0.11s/179kB /briefe=0.20s/238kB /fehlliste=0.19s/243kB /__data.json=0.12s/131kB",
-  "2026-12-16 13:47:56 Seiten [BRD-2020]: /=0.08s/122kB /briefe=0.11s/141kB /fehlliste=0.16s/141kB /__data.json=0.08s/64kB",
-  "2026-12-16 13:47:57 Seiten [WDB]: /=0.07s/44kB /briefe=0.07s/51kB /fehlliste=0.13s/37kB /__data.json=0.07s/7kB",
   "2026-12-16 13:48:03 Seiten: /bereiche=0.08s/12kB /suche=0.30s/8kB /durchgang=0.12s/96kB /pruefen=0.03s/66kB /angebote=1.94s/23kB /marke/SBZ-8-002=0.47s/42kB /ausgabe/SBZ-8-001=0.34s/89kB /marke/111-001=0.40s/71kB /ausgabe/111-001=0.30s/43kB /briefe/111-001=0.38s/29kB /brief/BF-111-001=0.50s/51kB /marke/SBZ-8-002/__data.json=0.35s/24kB /ausgabe/SBZ-8-001/__data.json=0.30s/29kB",
   "2026-12-16 13:48:07 Status-Cache komplett: 4195 ms",
   "2026-12-16 14:00:02 === Deployment startet (4ee0b8f 165: Hauptnummer-Bilder 2022–23 aus Google-Bildersuche (Teil 2, 94 neu) [deploy])",
@@ -63,6 +58,11 @@
   "2026-12-16 14:03:24 Seiten [BRD-2020]: /=0.07s/123kB /briefe=0.11s/142kB /fehlliste=0.16s/141kB /__data.json=0.08s/65kB",
   "2026-12-16 14:03:24 Seiten [WDB]: /=0.07s/42kB /briefe=0.06s/49kB /fehlliste=0.13s/37kB /__data.json=0.06s/7kB",
   "2026-12-16 14:03:30 Seiten: /bereiche=0.09s/12kB /suche=0.26s/8kB /durchgang=0.11s/96kB /pruefen=0.03s/66kB /angebote=2.04s/23kB /marke/SBZ-8-002=0.41s/42kB /ausgabe/SBZ-8-001=0.34s/89kB /marke/111-001=0.42s/71kB /ausgabe/111-001=0.33s/43kB /briefe/111-001=0.31s/29kB /brief/BF-111-001=0.42s/51kB /marke/SBZ-8-002/__data.json=0.26s/24kB /ausgabe/SBZ-8-001/__data.json=0.23s/29kB",
-  "2026-12-16 14:03:34 Status-Cache komplett: 3595 ms"
+  "2026-12-16 14:03:34 Status-Cache komplett: 3595 ms",
+  "2026-12-16 15:00:03 === Deployment startet (c490b26 166: Hauptnummer-Bilder 2023–25 aus Google-Bildersuche (Teil 3, 75 neu) [deploy])",
+  "2026-12-16 15:00:06 Sicherung angelegt",
+  "2026-12-16 15:00:08 lade bund2020_google_bilder_3.tar",
+  "2026-12-16 15:00:09 bund2020_google_bilder_3.tar: Prüfsumme passt nicht (212986b67d672dc0ca937eab0144fbc1e8ef0a35e4ffd4cc13608f72ec09f96b) – Freigabelink richtig?",
+  "2026-12-16 15:00:09 FEHLER: Bildpaket bund2020_google_bilder_3.tar konnte nicht geladen werden"
  ]
 }
