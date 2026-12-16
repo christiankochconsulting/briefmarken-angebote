@@ -1,14 +1,9 @@
 {
- "stand": "2026-12-16T15:00:11+01:00",
+ "stand": "2026-12-16T15:15:10+01:00",
  "ergebnis": "fehler",
- "commit": "c490b26e261f1fec3cd5f5cc1c92111daea7162b",
+ "commit": "7a4653eb39bc2006f0e4d0d8d3daad1745ec3b49",
  "meldung": "Bildpaket bund2020_google_bilder_3.tar konnte nicht geladen werden",
  "log": [
-  "2026-12-16 13:48:03 Seiten: /bereiche=0.08s/12kB /suche=0.30s/8kB /durchgang=0.12s/96kB /pruefen=0.03s/66kB /angebote=1.94s/23kB /marke/SBZ-8-002=0.47s/42kB /ausgabe/SBZ-8-001=0.34s/89kB /marke/111-001=0.40s/71kB /ausgabe/111-001=0.30s/43kB /briefe/111-001=0.38s/29kB /brief/BF-111-001=0.50s/51kB /marke/SBZ-8-002/__data.json=0.35s/24kB /ausgabe/SBZ-8-001/__data.json=0.30s/29kB",
-  "2026-12-16 13:48:07 Status-Cache komplett: 4195 ms",
-  "2026-12-16 14:00:02 === Deployment startet (4ee0b8f 165: Hauptnummer-Bilder 2022–23 aus Google-Bildersuche (Teil 2, 94 neu) [deploy])",
-  "2026-12-16 14:00:05 Sicherung angelegt",
-  "2026-12-16 14:00:08 lade bund2020_google_bilder_2.tar",
   "2026-12-16 14:00:11 Bildpaket bund2020_google_bilder_2.tar entpackt (94 Dateien)",
   "2026-12-16 14:01:05 lade 165_bilder_google_ab2010.sql",
   "2026-12-16 14:01:06 [briefmarken_test] spiele 165_bilder_google_ab2010.sql ein",
@@ -63,6 +58,11 @@
   "2026-12-16 15:00:06 Sicherung angelegt",
   "2026-12-16 15:00:08 lade bund2020_google_bilder_3.tar",
   "2026-12-16 15:00:09 bund2020_google_bilder_3.tar: Prüfsumme passt nicht (212986b67d672dc0ca937eab0144fbc1e8ef0a35e4ffd4cc13608f72ec09f96b) – Freigabelink richtig?",
-  "2026-12-16 15:00:09 FEHLER: Bildpaket bund2020_google_bilder_3.tar konnte nicht geladen werden"
+  "2026-12-16 15:00:09 FEHLER: Bildpaket bund2020_google_bilder_3.tar konnte nicht geladen werden",
+  "2026-12-16 15:15:03 === Deployment startet (7a4653e 167: Diagnose Markenheftchen-Hauptnummern (nur Lesen) [deploy])",
+  "2026-12-16 15:15:05 Sicherung angelegt",
+  "2026-12-16 15:15:07 lade bund2020_google_bilder_3.tar",
+  "2026-12-16 15:15:08 bund2020_google_bilder_3.tar: Prüfsumme passt nicht (27aeff2cf65b129498cabb3276bd528810cd155b4c5f1494cca9f190c754f094) – Freigabelink richtig?",
+  "2026-12-16 15:15:08 FEHLER: Bildpaket bund2020_google_bilder_3.tar konnte nicht geladen werden"
  ]
 }
