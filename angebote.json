@@ -1,58 +1,58 @@
 {
-  "stand": "2026-12-11",
-  "fehlliste_stand": "2026-12-11",
-  "eintraege": [
-    {
-      "ergebnis": "Angebot",
-      "typ": "Marke",
-      "ref": "111-016",
-      "minr": "111",
-      "art": "PF",
-      "fehlliste": "111-016 PF VII – PF fehlt",
-      "angebot": "111 VII postfrisch (Bruch im Schmuckband), gepr. Schlegel BPP",
-      "preis": 79.0,
-      "katalog": 120.0,
-      "haendler": "eBay",
-      "link": "https://www.ebay.de/itm/206729133324"
-    },
-    {
-      "ergebnis": "Angebot",
-      "typ": "Marke",
-      "ref": "111-017",
-      "minr": "111",
-      "art": "PF",
-      "fehlliste": "111-017 PF VIII – PF fehlt",
-      "angebot": "111 PLF VIII postfrisch, gepr. Rolle BPP mit Fotobefund",
-      "preis": 90.0,
-      "katalog": 125.0,
-      "haendler": "MA-Shops (Haus der Briefmarke/PhilNumis)",
-      "link": "https://www.ma-shops.de/hausderbriefmarke/item.php?id=3359086"
-    },
-    {
-      "ergebnis": "Angebot",
-      "typ": "Marke",
-      "ref": "111-082",
-      "minr": "111",
-      "art": "gest",
-      "fehlliste": "111-082 Ecke LU – gest fehlt",
-      "angebot": "111 Eckrand UL mit ESST auf Briefstück, ungeprüft (über Katalog)",
-      "preis": 39.0,
-      "katalog": 37.5,
-      "haendler": "MA-Shops (Teutoburger Philatelie)",
-      "link": "https://www.ma-shops.de/teutoburgerphilatelie/item.php?id=3699395"
-    },
-    {
-      "ergebnis": "Angebot",
-      "typ": "Marke",
-      "ref": "112-067",
-      "minr": "112",
-      "art": "gest",
-      "fehlliste": "112-067 Ecke RO – gest fehlt",
-      "angebot": "112 Eckrand OR mit SoSt auf Luxus-Briefstück, ungeprüft (über Katalog)",
-      "preis": 54.5,
-      "katalog": 46.88,
-      "haendler": "MA-Shops (Teutoburger Philatelie)",
-      "link": "https://www.ma-shops.de/teutoburgerphilatelie/item.php?id=3699396"
-    }
-  ]
+ "stand": "2026-12-18",
+ "fehlliste_stand": "2026-12-18",
+ "eintraege": [
+  {
+   "ergebnis": "Angebot",
+   "typ": "Marke",
+   "ref": "111-016",
+   "minr": "111",
+   "art": "PF",
+   "fehlliste": "111-016 PF VII – PF fehlt",
+   "angebot": "111 VII postfrisch, gepr. Schlegel BPP",
+   "preis": 79.0,
+   "katalog": 120.0,
+   "haendler": "eBay",
+   "link": "https://www.ebay.de/itm/206729133324"
+  },
+  {
+   "ergebnis": "Angebot",
+   "typ": "Marke",
+   "ref": "111-017",
+   "minr": "111",
+   "art": "PF",
+   "fehlliste": "111-017 PF VIII – PF fehlt",
+   "angebot": "111 VIII postfrisch, gepr. Rolle BPP (Fotobefund)",
+   "preis": 90.0,
+   "katalog": 125.0,
+   "haendler": "MA-Shops (PhilNumis/Haus der Briefmarke)",
+   "link": "https://www.ma-shops.de/hausderbriefmarke/item.php?id=3359086"
+  },
+  {
+   "ergebnis": "Angebot",
+   "typ": "Marke",
+   "ref": "111-082",
+   "minr": "111",
+   "art": "gest",
+   "fehlliste": "111-082 Ecke LU – gest fehlt",
+   "angebot": "111 Eckrand UL (Ecke LU) mit ESST auf Briefstück, ungeprüft (über Katalog)",
+   "preis": 39.0,
+   "katalog": 37.5,
+   "haendler": "MA-Shops (Teutoburger Philatelie)",
+   "link": "https://www.ma-shops.de/teutoburgerphilatelie/item.php?id=3699395"
+  },
+  {
+   "ergebnis": "Angebot",
+   "typ": "Marke",
+   "ref": "112-018",
+   "minr": "112",
+   "art": "gest",
+   "fehlliste": "112-018 PF VI – gest gesucht: geprüft",
+   "angebot": "112 VI gestempelt, BPP-Signatur (Auktion, Startpreis)",
+   "preis": 60.0,
+   "katalog": 150.0,
+   "haendler": "eBay",
+   "link": "https://www.ebay.de/itm/860233007296"
+  }
+ ]
 }
