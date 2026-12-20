@@ -1,33 +1,22 @@
 {
- "stand": "2026-12-13",
- "liste_stand": "2026-12-13",
- "gesucht": [
-  "BF-FRZO-WUEHO-32-004",
-  "BF-FRZO-BAD-32-004",
-  "BF-FRZO-BAD-33-004",
-  "BF-FRZO-WUEHO-33-004",
-  "BF-FRZO-WUEHO-34-004",
-  "BF-FRZO-RHPF-36-004",
-  "BF-SAAR-280-004",
-  "BF-SAAR-281-004",
-  "BF-SAAR-281-005",
-  "BF-SAAR-326-004",
-  "BF-SAAR-387-004",
-  "BF-SAAR-414-004",
-  "BF-BIZO-3-004",
-  "BF-BIZO-3-006",
-  "BF-BIZO-3-009",
-  "BF-BIZO-4-004",
-  "BF-BIZO-4-006",
-  "BF-BIZO-4-009"
- ],
- "vorschlaege": [
-  {
-   "ref": "BF-SAAR-414-004",
-   "bild_url": "https://www.delcampe.net/static/img_large/auction/001/930/813/743_001.jpg",
-   "seite_url": "https://www.delcampe.net/en_GB/collectables/stamps/saar/1957-59-federation/other-unclassified/saargebiet-saar-sarre-postkarte-heuss-minr-p-47-1957-siehe-scan-1930813743.html",
-   "quelle": "Delcampe",
-   "beschreibung": "Saar Postkarte Heuss MiNr. P 47 (1957) laut Angebotstitel – Erhaltung (ungebraucht/gebraucht) nicht angegeben, Bild bitte prüfen"
-  }
- ]
+  "stand": "2026-12-20",
+  "liste_stand": "2026-12-20",
+  "gesucht": [
+    "BF-FRZO-WUEHO-32-005",
+    "BF-FRZO-BAD-33-005",
+    "BF-FRZO-WUEHO-34-005",
+    "BF-FRZO-RHPF-37-004",
+    "BF-SAAR-280-005",
+    "BF-SAAR-389-004",
+    "BF-SAAR-389-005",
+    "BF-SAAR-414-005",
+    "BF-SAAR-415-004",
+    "BF-BIZO-3-008",
+    "BF-BIZO-4-026",
+    "BF-BIZO-78-004",
+    "BF-BIZO-80-004",
+    "BF-BIZO-80-006",
+    "BF-BIZO-80-013"
+  ],
+  "vorschlaege": []
 }
