@@ -1,26 +1,6 @@
 {
- "stand": "2026-12-13",
+ "stand": "2026-12-20",
  "eintraege": [
-  {
-   "art": "Ganzsache",
-   "ref": "BF-FRZO-WUEHO-32-004",
-   "typ": "Ganzsache",
-   "jahr": 1948,
-   "minr": "32",
-   "titel": "32 Ganzsache",
-   "nominal": "8 Pf",
-   "bemerkung": "Ganzsache P 1 (Württemberg): 8 (Pf) lilabraun (1949) – Ortsverkehr (⊙⊠ Fernverkehr 50 %) – ungebraucht 35 €"
-  },
-  {
-   "art": "Ganzsache",
-   "ref": "BF-FRZO-BAD-32-004",
-   "typ": "Ganzsache",
-   "jahr": 1948,
-   "minr": "32",
-   "titel": "32 Ganzsache",
-   "nominal": "8 Pf",
-   "bemerkung": "Ganzsache P 1 (Baden): 8 (Pf) lilabraun (1949) – Ortsverkehr (⊙⊠ Fernverkehr 60 %) – ungebraucht 24 €"
-  },
   {
    "art": "Ganzsache",
    "ref": "BF-FRZO-WUEHO-32-005",
@@ -63,16 +43,6 @@
   },
   {
    "art": "Ganzsache",
-   "ref": "BF-FRZO-BAD-32-007",
-   "typ": "Ganzsache",
-   "jahr": 1948,
-   "minr": "32",
-   "titel": "32 Ganzsache",
-   "nominal": "8 Pf",
-   "bemerkung": "Ganzsache P 4 A (Baden): Antwortteil"
-  },
-  {
-   "art": "Ganzsache",
    "ref": "BF-FRZO-WUEHO-32-007",
    "typ": "Ganzsache",
    "jahr": 1948,
@@ -83,33 +53,13 @@
   },
   {
    "art": "Ganzsache",
-   "ref": "BF-FRZO-BAD-33-004",
+   "ref": "BF-FRZO-BAD-32-007",
    "typ": "Ganzsache",
    "jahr": 1948,
-   "minr": "33",
-   "titel": "33 Ganzsache",
-   "nominal": "10 Pf",
-   "bemerkung": "Ganzsache P 2 (Baden): 10 (Pf) grün (1949) – ungebraucht 12 €"
-  },
-  {
-   "art": "Ganzsache",
-   "ref": "BF-FRZO-WUEHO-33-004",
-   "typ": "Ganzsache",
-   "jahr": 1948,
-   "minr": "33",
-   "titel": "33 Ganzsache",
-   "nominal": "10 Pf",
-   "bemerkung": "Ganzsache P 2 (Württemberg): 10 (Pf) grün (1949) – ungebraucht 12 €"
-  },
-  {
-   "art": "Ganzsache",
-   "ref": "BF-FRZO-WUEHO-33-005",
-   "typ": "Ganzsache",
-   "jahr": 1948,
-   "minr": "33",
-   "titel": "33 Ganzsache",
-   "nominal": "10 Pf",
-   "bemerkung": "Ganzsache P 5 (Württemberg): 10/10 (Pf) grün, Antwortkarte (1949) – ungebraucht 75 €"
+   "minr": "32",
+   "titel": "32 Ganzsache",
+   "nominal": "8 Pf",
+   "bemerkung": "Ganzsache P 4 A (Baden): Antwortteil"
   },
   {
    "art": "Ganzsache",
@@ -120,6 +70,16 @@
    "titel": "33 Ganzsache",
    "nominal": "10 Pf",
    "bemerkung": "Ganzsache P 5 (Baden): 10/10 (Pf) grün, Antwortkarte (1949) – ungebraucht 45 €"
+  },
+  {
+   "art": "Ganzsache",
+   "ref": "BF-FRZO-WUEHO-33-005",
+   "typ": "Ganzsache",
+   "jahr": 1948,
+   "minr": "33",
+   "titel": "33 Ganzsache",
+   "nominal": "10 Pf",
+   "bemerkung": "Ganzsache P 5 (Württemberg): 10/10 (Pf) grün, Antwortkarte (1949) – ungebraucht 75 €"
   },
   {
    "art": "Ganzsache",
@@ -170,16 +130,6 @@
    "titel": "34 Ganzsache",
    "nominal": "20 Pf",
    "bemerkung": "Ganzsache P 3 (Baden): 20 (Pf) lila (1949) – ungebraucht 35 €"
-  },
-  {
-   "art": "Ganzsache",
-   "ref": "BF-FRZO-WUEHO-34-004",
-   "typ": "Ganzsache",
-   "jahr": 1948,
-   "minr": "34",
-   "titel": "34 Ganzsache",
-   "nominal": "20 Pf",
-   "bemerkung": "Ganzsache P 3 (Württemberg): 20 (Pf) lila (1949) – ungebraucht 38 €"
   },
   {
    "art": "Ganzsache",
@@ -240,16 +190,6 @@
    "titel": "34 Ganzsache",
    "nominal": "20 Pf",
    "bemerkung": "Ganzsache P 6 A (Württemberg): Antwortteil"
-  },
-  {
-   "art": "Ganzsache",
-   "ref": "BF-FRZO-RHPF-36-004",
-   "typ": "Ganzsache",
-   "jahr": 1948,
-   "minr": "36",
-   "titel": "36 Ganzsache",
-   "nominal": "8 Pf",
-   "bemerkung": "Ganzsache P 1 (Rheinland-Pfalz): 8 (Pf) lilabraun, Porta Nigra (1949) – Ortsverkehr (⊙⊠ Fernverkehr 60 %) – ungebraucht 40 €"
   },
   {
    "art": "Ganzsache",
@@ -363,16 +303,6 @@
   },
   {
    "art": "Ganzsache",
-   "ref": "BF-SAAR-280-004",
-   "typ": "Ganzsache",
-   "jahr": 1949,
-   "minr": "280",
-   "titel": "280 Ganzsache",
-   "nominal": "12 Fr.",
-   "bemerkung": "Ganzsache P 33 (Saar): 12 F grün (1950) – ungebraucht 40 €"
-  },
-  {
-   "art": "Ganzsache",
    "ref": "BF-SAAR-280-005",
    "typ": "Ganzsache",
    "jahr": 1949,
@@ -453,26 +383,6 @@
   },
   {
    "art": "Ganzsache",
-   "ref": "BF-SAAR-281-004",
-   "typ": "Ganzsache",
-   "jahr": 1949,
-   "minr": "281",
-   "titel": "281 Ganzsache",
-   "nominal": "15 Fr.",
-   "bemerkung": "Ganzsache P 34 I (Saar): 15 F rot (1949), „Postkarte“ 24 mm – ungebraucht 30 €"
-  },
-  {
-   "art": "Ganzsache",
-   "ref": "BF-SAAR-281-005",
-   "typ": "Ganzsache",
-   "jahr": 1949,
-   "minr": "281",
-   "titel": "281 Ganzsache",
-   "nominal": "15 Fr.",
-   "bemerkung": "Ganzsache P 34 II (Saar): 15 F rot (1949), „Postkarte“ 21 mm – ungebraucht 28 €"
-  },
-  {
-   "art": "Ganzsache",
    "ref": "BF-SAAR-281-006",
    "typ": "Ganzsache",
    "jahr": 1949,
@@ -533,16 +443,6 @@
   },
   {
    "art": "Ganzsache",
-   "ref": "BF-SAAR-326-004",
-   "typ": "Ganzsache",
-   "jahr": 1952,
-   "minr": "326",
-   "titel": "326 Ganzsache",
-   "nominal": "12 Fr.",
-   "bemerkung": "Ganzsache P 41 (Saar): 12 F grün (1953), Hauptpostamt Saarbrücken – ungebraucht 8 €"
-  },
-  {
-   "art": "Ganzsache",
    "ref": "BF-SAAR-326-005",
    "typ": "Ganzsache",
    "jahr": 1952,
@@ -570,16 +470,6 @@
    "titel": "326 Ganzsache",
    "nominal": "12 Fr.",
    "bemerkung": "Ganzsache P 42 A (Saar): Antwortteil"
-  },
-  {
-   "art": "Ganzsache",
-   "ref": "BF-SAAR-387-004",
-   "typ": "Ganzsache",
-   "jahr": 1957,
-   "minr": "387",
-   "titel": "387 Ganzsache",
-   "nominal": "12 Fr.",
-   "bemerkung": "Ganzsache P 43 (Saar): 12 (F) orange (1957), Heuss ohne Währungsangabe – ungebraucht 8 €"
   },
   {
    "art": "Ganzsache",
@@ -650,16 +540,6 @@
    "titel": "389 Ganzsache",
    "nominal": "18 Fr.",
    "bemerkung": "Ganzsache P 46 A (Saar): Antwortteil"
-  },
-  {
-   "art": "Ganzsache",
-   "ref": "BF-SAAR-414-004",
-   "typ": "Ganzsache",
-   "jahr": 1957,
-   "minr": "414",
-   "titel": "414 Ganzsache",
-   "nominal": "12 Fr.",
-   "bemerkung": "Ganzsache P 47 (Saar): 12 F braunorange (Dez. 1957), Heuss mit Währungsangabe – ungebraucht 5,50 €"
   },
   {
    "art": "Ganzsache",
@@ -773,16 +653,6 @@
   },
   {
    "art": "Ganzsache",
-   "ref": "BF-BIZO-3-004",
-   "typ": "Ganzsache",
-   "jahr": 1945,
-   "minr": "3",
-   "titel": "3 Ganzsache",
-   "nominal": "5 Pf",
-   "bemerkung": "Ganzsache P 900 a (Amerik. Zone (RPD Stuttgart)): 5 Pf hellgrün (Nov. 45), rahmfarben, glatt – ⊙ nur Ortsverwendung bis 28.2.1946 – ungebraucht 6 €"
-  },
-  {
-   "art": "Ganzsache",
    "ref": "BF-BIZO-3-005",
    "typ": "Ganzsache",
    "jahr": 1945,
@@ -790,16 +660,6 @@
    "titel": "3 Ganzsache",
    "nominal": "5 Pf",
    "bemerkung": "Ganzsache P 900 b (Amerik. Zone (RPD Stuttgart)): 5 Pf hellgrün (Nov. 45), sämisch, rau – ungebraucht 6 €"
-  },
-  {
-   "art": "Ganzsache",
-   "ref": "BF-BIZO-3-006",
-   "typ": "Ganzsache",
-   "jahr": 1945,
-   "minr": "3",
-   "titel": "3 Ganzsache",
-   "nominal": "5 Pf",
-   "bemerkung": "Ganzsache P 902 (Amerik. Zone (Bayern)): 5 Pf schwärzlicholivgrün (Sept. 1945), Wst AM Post „M“ im Hochoval – ungebraucht 8 €"
   },
   {
    "art": "Ganzsache",
@@ -823,26 +683,6 @@
   },
   {
    "art": "Ganzsache",
-   "ref": "BF-BIZO-3-009",
-   "typ": "Ganzsache",
-   "jahr": 1945,
-   "minr": "3",
-   "titel": "3 Ganzsache",
-   "nominal": "5 Pf",
-   "bemerkung": "Ganzsache P 906 (Britische Zone): 7 Pf schwarz neben 5 Pf hellgrün (März 1946), Aufbrauchsausgabe auf P 904 – ungebraucht 250 €"
-  },
-  {
-   "art": "Ganzsache",
-   "ref": "BF-BIZO-4-004",
-   "typ": "Ganzsache",
-   "jahr": 1945,
-   "minr": "4",
-   "titel": "4 Ganzsache",
-   "nominal": "6 Pf",
-   "bemerkung": "Ganzsache P 901 a (Amerik. Zone (RPD Stuttgart)): 6 Pf dunkelgrün (Okt. 45), rahmfarben, glatt – ungebraucht 15 €"
-  },
-  {
-   "art": "Ganzsache",
    "ref": "BF-BIZO-4-005",
    "typ": "Ganzsache",
    "jahr": 1945,
@@ -850,16 +690,6 @@
    "titel": "4 Ganzsache",
    "nominal": "6 Pf",
    "bemerkung": "Ganzsache P 901 b (Amerik. Zone (RPD Stuttgart)): 6 Pf dunkelgrün (Okt. 45), sämisch, rau – ungebraucht 4 €"
-  },
-  {
-   "art": "Ganzsache",
-   "ref": "BF-BIZO-4-006",
-   "typ": "Ganzsache",
-   "jahr": 1945,
-   "minr": "4",
-   "titel": "4 Ganzsache",
-   "nominal": "6 Pf",
-   "bemerkung": "Ganzsache P 903 (Amerik. Zone (Bayern)): 6 Pf violett (Sept. 1945), Wst AM Post „M“ im Hochoval – ungebraucht 6 €"
   },
   {
    "art": "Ganzsache",
@@ -880,16 +710,6 @@
    "titel": "4 Ganzsache",
    "nominal": "6 Pf",
    "bemerkung": "Ganzsache P 903 I/02 (Amerik. Zone (Bayern)): Type I, Druckvermerk /02 – ungebraucht 30 €"
-  },
-  {
-   "art": "Ganzsache",
-   "ref": "BF-BIZO-4-009",
-   "typ": "Ganzsache",
-   "jahr": 1945,
-   "minr": "4",
-   "titel": "4 Ganzsache",
-   "nominal": "6 Pf",
-   "bemerkung": "Ganzsache P 903 I/03 (Amerik. Zone (Bayern)): Type I, Druckvermerk /03 – ungebraucht 10 €"
   },
   {
    "art": "Ganzsache",
@@ -1000,7 +820,187 @@
    "titel": "4 Ganzsache",
    "nominal": "6 Pf",
    "bemerkung": "Ganzsache P 903 PF II (Amerik. Zone (Bayern)): Plattenfehler: weiße Randlinie rechts neben zweitem „D“ von „DEUTSCHLAND“ ausgefüllt (Wst. I) – ungebraucht 50 €"
+  },
+  {
+   "art": "Ganzsache",
+   "ref": "BF-BIZO-4-021",
+   "typ": "Ganzsache",
+   "jahr": 1945,
+   "minr": "4",
+   "titel": "4 Ganzsache",
+   "nominal": "6 Pf",
+   "bemerkung": "Ganzsache P 903 PF III (Amerik. Zone (Bayern)): Plattenfehler: weißer Fleck im „C“ von „DEUTSCHLAND“ (Wst. I) – ungebraucht 40 €"
+  },
+  {
+   "art": "Ganzsache",
+   "ref": "BF-BIZO-4-022",
+   "typ": "Ganzsache",
+   "jahr": 1945,
+   "minr": "4",
+   "titel": "4 Ganzsache",
+   "nominal": "6 Pf",
+   "bemerkung": "Ganzsache P 903 PF IV (Amerik. Zone (Bayern)): Plattenfehler: beide „N“ im rechten „PFENNIG“ rechts unten verkürzt (Wst. III) – ungebraucht 90 €"
+  },
+  {
+   "art": "Ganzsache",
+   "ref": "BF-BIZO-4-023",
+   "typ": "Ganzsache",
+   "jahr": 1945,
+   "minr": "4",
+   "titel": "4 Ganzsache",
+   "nominal": "6 Pf",
+   "bemerkung": "Ganzsache P 903 PF V (Amerik. Zone (Bayern)): Plattenfehler: Farbstrich im „N“ von „DEUTSCHLAND“ (Wst. I) – ungebraucht 50 €"
+  },
+  {
+   "art": "Ganzsache",
+   "ref": "BF-BIZO-4-024",
+   "typ": "Ganzsache",
+   "jahr": 1945,
+   "minr": "4",
+   "titel": "4 Ganzsache",
+   "nominal": "6 Pf",
+   "bemerkung": "Ganzsache P 903 PF VI (Amerik. Zone (Bayern)): Plattenfehler: weißer Fleck zwischen „L“ und „A“ in „DEUTSCHLAND“ (Wst. I und IV) – ungebraucht 60 €"
+  },
+  {
+   "art": "Ganzsache",
+   "ref": "BF-BIZO-4-025",
+   "typ": "Ganzsache",
+   "jahr": 1945,
+   "minr": "4",
+   "titel": "4 Ganzsache",
+   "nominal": "6 Pf",
+   "bemerkung": "Ganzsache P 903 PF VII (Amerik. Zone (Bayern)): Plattenfehler: weiße Linie rechts neben „IG“ des rechten „PFENNIG“ teilweise ausgefüllt (Wst. I) – ungebraucht 40 €"
+  },
+  {
+   "art": "Ganzsache",
+   "ref": "BF-BIZO-4-026",
+   "typ": "Ganzsache",
+   "jahr": 1945,
+   "minr": "4",
+   "titel": "4 Ganzsache",
+   "nominal": "6 Pf",
+   "bemerkung": "Ganzsache P 905 (Britische Zone): 6 Pf gelb, grau- bis rötlichsämisch (Nov. 1945), Wst „M“ im Hochoval – ungebraucht 2,50 €"
+  },
+  {
+   "art": "Ganzsache",
+   "ref": "BF-BIZO-78-004",
+   "typ": "Ganzsache",
+   "jahr": 1948,
+   "minr": "78",
+   "titel": "78 Ganzsache",
+   "nominal": "8 Pf",
+   "bemerkung": "Ganzsache P 1 (Amerik. u. brit. Zone): 8 (Pf) orange (1948), Wst Holstentor Lübeck – ungebraucht 4 €"
+  },
+  {
+   "art": "Ganzsache",
+   "ref": "BF-BIZO-78-005",
+   "typ": "Ganzsache",
+   "jahr": 1948,
+   "minr": "78",
+   "titel": "78 Ganzsache",
+   "nominal": "8 Pf",
+   "bemerkung": "Ganzsache P 6 (Amerik. u. brit. Zone): 8 (Pf) orange (1950), Vordruckänderung – ungebraucht 32 €"
+  },
+  {
+   "art": "Ganzsache",
+   "ref": "BF-BIZO-80-004",
+   "typ": "Ganzsache",
+   "jahr": 1948,
+   "minr": "80",
+   "titel": "80 Ganzsache",
+   "nominal": "10 Pf",
+   "bemerkung": "Ganzsache P 2 I (Amerik. u. brit. Zone): 10 (Pf) grün (1948), „Postkarte“ 20 mm – ungebraucht 1,40 €"
+  },
+  {
+   "art": "Ganzsache",
+   "ref": "BF-BIZO-80-005",
+   "typ": "Ganzsache",
+   "jahr": 1948,
+   "minr": "80",
+   "titel": "80 Ganzsache",
+   "nominal": "10 Pf",
+   "bemerkung": "Ganzsache P 2 II (Amerik. u. brit. Zone): 10 (Pf) grün (1948), „Postkarte“ 24 mm – ungebraucht 65 €"
+  },
+  {
+   "art": "Ganzsache",
+   "ref": "BF-BIZO-80-006",
+   "typ": "Ganzsache",
+   "jahr": 1948,
+   "minr": "80",
+   "titel": "80 Ganzsache",
+   "nominal": "10 Pf",
+   "bemerkung": "Ganzsache P 4 (Amerik. u. brit. Zone): 10/10 (Pf) grün, Antwortkarte (1948) – ungebraucht 20 €"
+  },
+  {
+   "art": "Ganzsache",
+   "ref": "BF-BIZO-80-007",
+   "typ": "Ganzsache",
+   "jahr": 1948,
+   "minr": "80",
+   "titel": "80 Ganzsache",
+   "nominal": "10 Pf",
+   "bemerkung": "Ganzsache P 4 F (Amerik. u. brit. Zone): Frageteil"
+  },
+  {
+   "art": "Ganzsache",
+   "ref": "BF-BIZO-80-008",
+   "typ": "Ganzsache",
+   "jahr": 1948,
+   "minr": "80",
+   "titel": "80 Ganzsache",
+   "nominal": "10 Pf",
+   "bemerkung": "Ganzsache P 4 A (Amerik. u. brit. Zone): Antwortteil"
+  },
+  {
+   "art": "Ganzsache",
+   "ref": "BF-BIZO-80-009",
+   "typ": "Ganzsache",
+   "jahr": 1948,
+   "minr": "80",
+   "titel": "80 Ganzsache",
+   "nominal": "10 Pf",
+   "bemerkung": "Ganzsache P 7 (Amerik. u. brit. Zone): 10 (Pf) grün (1950), Vordruckänderung – ungebraucht 9 €"
+  },
+  {
+   "art": "Ganzsache",
+   "ref": "BF-BIZO-80-010",
+   "typ": "Ganzsache",
+   "jahr": 1948,
+   "minr": "80",
+   "titel": "80 Ganzsache",
+   "nominal": "10 Pf",
+   "bemerkung": "Ganzsache P 8 (Amerik. u. brit. Zone): 10/10 (Pf) grün, Antwortkarte (1950) – ungebraucht 180 €"
+  },
+  {
+   "art": "Ganzsache",
+   "ref": "BF-BIZO-80-011",
+   "typ": "Ganzsache",
+   "jahr": 1948,
+   "minr": "80",
+   "titel": "80 Ganzsache",
+   "nominal": "10 Pf",
+   "bemerkung": "Ganzsache P 8 F (Amerik. u. brit. Zone): Frageteil"
+  },
+  {
+   "art": "Ganzsache",
+   "ref": "BF-BIZO-80-012",
+   "typ": "Ganzsache",
+   "jahr": 1948,
+   "minr": "80",
+   "titel": "80 Ganzsache",
+   "nominal": "10 Pf",
+   "bemerkung": "Ganzsache P 8 A (Amerik. u. brit. Zone): Antwortteil"
+  },
+  {
+   "art": "Ganzsache",
+   "ref": "BF-BIZO-80-013",
+   "typ": "Ganzsache",
+   "jahr": 1948,
+   "minr": "80",
+   "titel": "80 Ganzsache",
+   "nominal": "10 Pf",
+   "bemerkung": "Ganzsache FP 1 (Amerik. u. brit. Zone): Funklotterie-Postkarte 10 (70 Pf) grün, grausämisch (1949) – ungebraucht 60 €"
   }
  ],
- "offen_gesamt": 37475
+ "offen_gesamt": 33631
 }
